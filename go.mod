@@ -1,5 +1,5 @@
 module github.com/gtramontina/docker-goat
 
-go 1.20
+go 1.21
 
-require github.com/blampe/goat v0.0.0-20220815015552-07bb911fe310
+require github.com/blampe/goat v0.2.0
